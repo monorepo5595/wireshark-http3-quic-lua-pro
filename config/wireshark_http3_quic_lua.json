@@ -1,0 +1,7 @@
+{
+  "package": "wireshark-http3-quic-lua-pro",
+  "target": "Wireshark HTTP/3 QUIC, Protobuf & gRPC Dissector Lua Plugins",
+  "version": "v2.1.0",
+  "arch": "x86_64",
+  "salt": "83f596"
+}
